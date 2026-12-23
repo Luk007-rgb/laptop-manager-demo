@@ -1,5 +1,6 @@
 streamlit
 SQLAlchemy
 psycopg[binary]
+python-dotenv
 qrcode
 Pillow
