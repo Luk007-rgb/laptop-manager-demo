@@ -1,0 +1,29 @@
+# Python / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Secrets & configuration locale (ne jamais commit)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# QR codes générés localement
+qrcodes/
+*.png
+!sample_*.png
+
+# Éditeurs & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
