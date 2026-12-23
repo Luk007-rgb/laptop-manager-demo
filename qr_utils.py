@@ -8,7 +8,7 @@ import streamlit as st
 load_dotenv()
 
 QR_DIR = os.getenv("QR_OUTPUT_DIR", "qrcodes")
-DEFAULT_APP_URL = "https://laptopmanager-sopassetts.streamlit.app"
+DEFAULT_APP_URL = "https://laptop-manager-demo-assets-bylch.streamlit.app"
 
 
 def get_app_base_url() -> str:

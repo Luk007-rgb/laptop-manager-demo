@@ -86,7 +86,7 @@ def compute_proof(asset_tag: str, action_type: str, condition_check: str, actor_
 
 def build_proof_qr_bytes(receipt_code: str, asset_tag: str, action_type: str) -> bytes:
     action_slug = "restituer" if action_type == "Restitué" else "garder"
-    base_url = _get_secret_or_env("APP_BASE_URL", "https://laptopmanager-sopassetts.streamlit.app").rstrip("/")
+    base_url = _get_secret_or_env("APP_BASE_URL", "https://laptop-manager-demo-assets-bylch.streamlit.app").rstrip("/")
     from urllib.parse import urlencode
 
     qr_url = f"{base_url}/?{urlencode({'asset': asset_tag, 'action': action_slug, 'receipt': receipt_code})}"
